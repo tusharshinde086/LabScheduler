@@ -1,0 +1,129 @@
+/* ================================
+   Background for ALL Pages
+================================ */
+body {
+    margin: 0;
+    padding: 40px;
+    background: url("../images/back4.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(1px);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================================
+   Glass Effect Container
+================================ */
+.container {
+    width: 420px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* ================================
+   Titles
+================================ */
+h2 {
+    text-align: center;
+    color: #fff;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px rgba(0,0,0,0.6);
+}
+
+/* ================================
+   Inputs
+================================ */
+input[type=text], input[type=date], input[type=time], input[type=password] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 15px 0;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    background: rgba(255,255,255,0.85);
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 8px #2196F3;
+}
+
+/* ================================
+   Buttons
+================================ */
+.btn, .btn-danger {
+    padding: 8px 18px;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.btn {
+    background: #007bff;
+}
+
+.btn-danger {
+    background: #d9534f;
+}
+
+.btn:hover {
+    background: #0056b3;
+    box-shadow: 0 0 12px #0056b3;
+}
+
+.btn-danger:hover {
+    background: #b52b27;
+    box-shadow: 0 0 12px #b52b27;
+}
+
+/* ================================
+   Table Style
+================================ */
+table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.35);
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    text-align: center;
+    color: #fff;
+}
+
+th {
+    background: rgba(0,0,0,0.55);
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+tr:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* ================================
+   Header & Footer
+================================ */
+header, footer {
+    text-align: center;
+    color: white;
+    padding: 12px;
+    background: rgba(0,0,0,0.6);
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
